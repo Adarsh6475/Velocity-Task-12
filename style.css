@@ -1,0 +1,27 @@
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        padding: 10px;
+      }
+      img {
+        width: 400px;
+        height: 400px;
+        margin: 10px;
+        border: 2px solid black;
+      }
+
+      
+      /* Task 1: Fill the space without stretching (crop if needed) */
+      
+      .img-1 {
+        object-fit: cover; /* fills container, may crop image */
+      }
+      
+      /* Task 2: Fit the whole image without cropping or stretching */
+    
+      .img-2 {
+        object-fit: contain; /* shows entire image with possible empty space */
+      }
